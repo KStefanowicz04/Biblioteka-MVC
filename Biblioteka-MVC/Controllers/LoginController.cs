@@ -34,5 +34,19 @@ namespace Biblioteka_MVC.Controllers
 
             return RedirectToAction("Index", "Home");
         }
+
+        // GET: Logout
+        // Wylogowuje użytkownika
+        [Route("/Logout")]
+        public async Task<ActionResult> Logout(string returnUrl = null)
+        {
+            // Kod wylogowania tutaj
+
+            // Jeśli podano returnLogin, użytkownik zostanie tam przekierowany po wylogowaniu
+            if (!string.IsNullOrEmpty(returnUrl) && Url.IsLocalUrl(returnUrl))
+                return Redirect(returnUrl);
+
+            return RedirectToAction("Index", "Home");
+        }
     }
 }
