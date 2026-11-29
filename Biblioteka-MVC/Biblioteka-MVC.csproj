@@ -143,6 +143,10 @@
     <Compile Include="Migrations\202611291815395_AddUsersTable.Designer.cs">
       <DependentUpon>202611291815395_AddUsersTable.cs</DependentUpon>
     </Compile>
+    <Compile Include="Migrations\202611292000000_AddImageUrlToAuthors.cs" />
+    <Compile Include="Migrations\202611292000000_AddImageUrlToAuthors.Designer.cs">
+      <DependentUpon>202611292000000_AddImageUrlToAuthors.cs</DependentUpon>
+    </Compile>
     <Compile Include="Migrations\Configuration.cs" />
     <Compile Include="Models\RegisterModel.cs" />
     <Compile Include="Models\LoginModel.cs" />
@@ -261,6 +265,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Migrations\202611291815395_AddUsersTable.resx">
       <DependentUpon>202611291815395_AddUsersTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202611292000000_AddImageUrlToAuthors.resx">
+      <DependentUpon>202611292000000_AddImageUrlToAuthors.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <PropertyGroup>

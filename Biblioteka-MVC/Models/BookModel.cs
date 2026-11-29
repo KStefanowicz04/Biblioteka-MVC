@@ -33,5 +33,8 @@ namespace Biblioteka_MVC.Models
         [Display(Name = "Numer ISBN")]
         [Required(ErrorMessage = "Numer ISBN jest wymagany")]
         public string ISBN { get; set; }
+
+        [Display(Name = "Adres obrazu")]
+        public string ImageUrl { get; set; }
     }
 }
