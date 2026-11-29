@@ -18,3 +18,7 @@ select,
 textarea {
     max-width: 280px;
 }
+
+.catalog-search-input {
+    max-width: none;
+}
