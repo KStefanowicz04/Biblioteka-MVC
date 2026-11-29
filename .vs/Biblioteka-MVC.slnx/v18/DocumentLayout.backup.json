@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\anton\\Documents\\biblioteka-projekt\\Biblioteka-MVC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\Documents\\biblioteka-projekt\\Biblioteka-MVC\\biblioteka-mvc\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|c:\\users\\anton\\documents\\biblioteka-projekt\\biblioteka-mvc\\biblioteka-mvc\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|c:\\users\\anton\\documents\\biblioteka-projekt\\biblioteka-mvc\\biblioteka-mvc\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\Documents\\biblioteka-projekt\\Biblioteka-MVC\\biblioteka-mvc\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -114,21 +114,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RegisterController.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\Documents\\biblioteka-projekt\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\RegisterController.cs",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\RegisterController.cs",
-              "ToolTip": "C:\\Users\\anton\\Documents\\biblioteka-projekt\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\RegisterController.cs",
-              "RelativeToolTip": "Biblioteka-MVC\\Controllers\\RegisterController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T14:17:51.418Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 3,
@@ -209,10 +196,22 @@
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\BooksController.cs",
               "ToolTip": "C:\\Users\\anton\\Documents\\biblioteka-projekt\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\BooksController.cs",
               "RelativeToolTip": "Biblioteka-MVC\\Controllers\\BooksController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-17T15:15:03.333Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\biblioteka-projekt\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\biblioteka-projekt\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T14:17:51.418Z"
             },
             {
               "$type": "Document",

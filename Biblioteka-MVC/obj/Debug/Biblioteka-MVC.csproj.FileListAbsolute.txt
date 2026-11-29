@@ -168,3 +168,4 @@ C:\Users\anton\Documents\biblioteka-projekt\Biblioteka-MVC\Biblioteka-MVC\obj\De
 C:\Users\anton\Documents\biblioteka-projekt\Biblioteka-MVC\Biblioteka-MVC\obj\Debug\Bibliote.6E0A19EF.Up2Date
 C:\Users\anton\Documents\biblioteka-projekt\Biblioteka-MVC\Biblioteka-MVC\obj\Debug\Biblioteka-MVC.dll
 C:\Users\anton\Documents\biblioteka-projekt\Biblioteka-MVC\Biblioteka-MVC\obj\Debug\Biblioteka-MVC.pdb
+C:\Users\anton\Documents\biblioteka-projekt\Biblioteka-MVC\Biblioteka-MVC\obj\Debug\Biblioteka_MVC.Migrations.AddUsersTable.resources
