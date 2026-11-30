@@ -22,3 +22,45 @@ textarea {
 .catalog-search-input {
     max-width: none;
 }
+
+html.dark-mode body {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+html.dark-mode .card {
+    background-color: #1f2937;
+    border-color: #374151;
+    color: #e5e7eb;
+}
+
+html.dark-mode .card-footer,
+html.dark-mode .bg-white {
+    background-color: #1f2937 !important;
+}
+
+html.dark-mode .bg-light {
+    background-color: #374151 !important;
+    color: #d1d5db !important;
+}
+
+html.dark-mode .form-control,
+html.dark-mode .input-group-text,
+html.dark-mode select,
+html.dark-mode textarea {
+    background-color: #1f2937;
+    border-color: #4b5563;
+    color: #e5e7eb;
+}
+
+html.dark-mode .form-control::placeholder {
+    color: #9ca3af;
+}
+
+html.dark-mode .text-muted {
+    color: #9ca3af !important;
+}
+
+html.dark-mode hr {
+    border-color: #4b5563;
+}

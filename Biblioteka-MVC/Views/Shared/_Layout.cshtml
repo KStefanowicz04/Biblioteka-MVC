@@ -6,6 +6,7 @@
         <title>@ViewBag.Title - My ASP.NET Application</title>
         @Styles.Render("~/Content/css")
         @Scripts.Render("~/bundles/modernizr")
+        <script src="@Url.Content("~/Scripts/theme.js")"></script>
 
         @* Ikony od Google *@
         <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
@@ -34,7 +35,7 @@
                 <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
                     <ul class="navbar-nav ms-auto">
                         <li>
-                            <button class="btn btn-link nav-link p-0 border-0" type="button" title="Zmień tryb">
+                            <button id="themeToggle" class="btn btn-link nav-link p-0 border-0" type="button" title="Przełącz na tryb nocny" aria-label="Przełącz na tryb nocny" aria-pressed="false">
                                 <i class="material-icons">wb_sunny</i>
                             </button>
                         </li>
