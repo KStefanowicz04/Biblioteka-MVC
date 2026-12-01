@@ -23,6 +23,10 @@ namespace Biblioteka_MVC.Models
         [Display(Name = "Nazwisko")]
         public string Surname { get; set; }
 
+        // Adres obrazu autora
+        [Display(Name = "Adres obrazu")]
+        public string ImageUrl { get; set; }
+
         // Książki autora
         public ICollection<Book> Books { get; set; }
     }

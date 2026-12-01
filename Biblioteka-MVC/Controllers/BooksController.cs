@@ -46,7 +46,7 @@ namespace Biblioteka_MVC.Controllers
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Create([Bind(Include = "Id,Title,PublishingDate,ISBN")] Book book)
+        public ActionResult Create([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl")] Book book)
         {
             if (ModelState.IsValid)
             {
@@ -78,7 +78,7 @@ namespace Biblioteka_MVC.Controllers
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Edit([Bind(Include = "Id,Title,PublishingDate,ISBN")] Book book)
+        public ActionResult Edit([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl")] Book book)
         {
             if (ModelState.IsValid)
             {

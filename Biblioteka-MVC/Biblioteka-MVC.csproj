@@ -139,6 +139,14 @@
     <Compile Include="Migrations\202611171547254_Init.Designer.cs">
       <DependentUpon>202611171547254_Init.cs</DependentUpon>
     </Compile>
+    <Compile Include="Migrations\202611291815395_AddUsersTable.cs" />
+    <Compile Include="Migrations\202611291815395_AddUsersTable.Designer.cs">
+      <DependentUpon>202611291815395_AddUsersTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202611292000000_AddImageUrlToAuthors.cs" />
+    <Compile Include="Migrations\202611292000000_AddImageUrlToAuthors.Designer.cs">
+      <DependentUpon>202611292000000_AddImageUrlToAuthors.cs</DependentUpon>
+    </Compile>
     <Compile Include="Migrations\Configuration.cs" />
     <Compile Include="Models\RegisterModel.cs" />
     <Compile Include="Models\LoginModel.cs" />
@@ -149,8 +157,8 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="App_Data\LibraryDatabase.mdf" />
-    <Content Include="App_Data\LibraryDatabase_log.ldf">
+    <Content Include="AppData\LibraryDatabase.mdf" />
+    <Content Include="AppData\LibraryDatabase_log.ldf">
       <DependentUpon>LibraryDatabase.mdf</DependentUpon>
     </Content>
     <Content Include="Content\bootstrap-grid.css" />
@@ -189,6 +197,7 @@
     <Content Include="Scripts\jquery.validate.unobtrusive.js" />
     <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
     <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="Scripts\theme.js" />
     <Content Include="Web.config" />
     <Content Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
@@ -221,6 +230,7 @@
     <Content Include="Views\Sukces.cshtml" />
   </ItemGroup>
   <ItemGroup>
+    <Folder Include="AppData\" />
     <Folder Include="Data\" />
   </ItemGroup>
   <ItemGroup>
@@ -253,6 +263,12 @@
   <ItemGroup>
     <EmbeddedResource Include="Migrations\202611171547254_Init.resx">
       <DependentUpon>202611171547254_Init.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202611291815395_AddUsersTable.resx">
+      <DependentUpon>202611291815395_AddUsersTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202611292000000_AddImageUrlToAuthors.resx">
+      <DependentUpon>202611292000000_AddImageUrlToAuthors.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <PropertyGroup>
