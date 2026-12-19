@@ -38,6 +38,15 @@ namespace Biblioteka_MVC.Models
         [Display(Name = "Adres obrazu")]
         public string ImageUrl { get; set; }
 
+        // Stany magazynowe książki
+        [Display(Name = "Liczba egzemplarzy")]
+        [Range(0, int.MaxValue, ErrorMessage = "Liczba egzemplarzy nie może być ujemna")]
+        public int TotalCopies { get; set; }
+
+        [Display(Name = "Dostępne egzemplarze")]
+        [Range(0, int.MaxValue, ErrorMessage = "Liczba dostępnych egzemplarzy nie może być ujemna")]
+        public int AvailableCopies { get; set; }
+
         // Gatunki książki
         [Display(Name = "Gatunki")]
         public virtual ICollection<Genre> Genres { get; set; } = new List<Genre>();

@@ -70,8 +70,13 @@ namespace Biblioteka_MVC.Controllers
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Create([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl")] Book book, int? selectedAuthorId, int[] selectedGenreIds)
+        public ActionResult Create([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl,TotalCopies,AvailableCopies")] Book book, int? selectedAuthorId, int[] selectedGenreIds)
         {
+            if (book.AvailableCopies > book.TotalCopies)
+            {
+                ModelState.AddModelError("AvailableCopies", "Liczba dostępnych egzemplarzy nie może przekraczać łącznej liczby egzemplarzy.");
+            }
+
             if (ModelState.IsValid)
             {
                 if (selectedAuthorId.HasValue)
@@ -126,8 +131,13 @@ namespace Biblioteka_MVC.Controllers
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Edit([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl")] Book book, int? selectedAuthorId, int[] selectedGenreIds)
+        public ActionResult Edit([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl,TotalCopies,AvailableCopies")] Book book, int? selectedAuthorId, int[] selectedGenreIds)
         {
+            if (book.AvailableCopies > book.TotalCopies)
+            {
+                ModelState.AddModelError("AvailableCopies", "Liczba dostępnych egzemplarzy nie może przekraczać łącznej liczby egzemplarzy.");
+            }
+
             if (ModelState.IsValid)
             {
                 var existingBook = db.Books.Include(b => b.Authors).Include(b => b.Genres).FirstOrDefault(b => b.Id == book.Id);
@@ -140,6 +150,8 @@ namespace Biblioteka_MVC.Controllers
                 existingBook.PublishingDate = book.PublishingDate;
                 existingBook.ISBN = book.ISBN;
                 existingBook.ImageUrl = book.ImageUrl;
+                existingBook.TotalCopies = book.TotalCopies;
+                existingBook.AvailableCopies = book.AvailableCopies;
 
                 existingBook.Authors.Clear();
                 if (selectedAuthorId.HasValue)

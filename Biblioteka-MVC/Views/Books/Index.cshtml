@@ -36,6 +36,9 @@
                         @string.Join(", ", item.Authors.OrderBy(a => a.Surname).ThenBy(a => a.Name).Select(a => (a.Name + " " + a.Surname).Trim()))
                     </p>
                 }
+                <p class="card-text small mb-1 @(item.AvailableCopies > 0 ? "text-success" : "text-danger")">
+                    Dostępne: @item.AvailableCopies / @item.TotalCopies
+                </p>
                 @if (item.Genres != null && item.Genres.Any())
                 {
                     <div class="d-flex flex-wrap gap-1 mt-2">
