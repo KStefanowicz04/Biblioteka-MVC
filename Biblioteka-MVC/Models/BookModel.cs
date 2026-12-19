@@ -21,7 +21,8 @@ namespace Biblioteka_MVC.Models
         public string Title { get; set; }
 
         // Autor/Autorzy Książki
-        public virtual ICollection<Author> Authors { get; set; }
+        [Display(Name = "Autorzy")]
+        public virtual ICollection<Author> Authors { get; set; } = new List<Author>();
 
         // Data wydanai książki
         [Display(Name = "Data wydania")]
@@ -36,5 +37,9 @@ namespace Biblioteka_MVC.Models
 
         [Display(Name = "Adres obrazu")]
         public string ImageUrl { get; set; }
+
+        // Gatunki książki
+        [Display(Name = "Gatunki")]
+        public virtual ICollection<Genre> Genres { get; set; } = new List<Genre>();
     }
 }

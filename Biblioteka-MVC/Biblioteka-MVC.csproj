@@ -153,12 +153,13 @@
     <Compile Include="Models\UserModel.cs" />
     <Compile Include="Models\AuthorModel.cs" />
     <Compile Include="Models\BookModel.cs" />
+    <Compile Include="Models\GenreModel.cs" />
     <Compile Include="Models\LibraryDatabaseContext.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="AppData\LibraryDatabase.mdf" />
-    <Content Include="AppData\LibraryDatabase_log.ldf">
+    <Content Include="App_Data\LibraryDatabase.mdf" />
+    <Content Include="App_Data\LibraryDatabase_log.ldf">
       <DependentUpon>LibraryDatabase.mdf</DependentUpon>
     </Content>
     <Content Include="Content\bootstrap-grid.css" />

@@ -42,6 +42,48 @@
             @Html.DisplayFor(model => model.ImageUrl)
         </dd>
 
+        <dt>
+            @Html.DisplayNameFor(model => model.Authors)
+        </dt>
+
+        <dd>
+            @if (Model.Authors != null && Model.Authors.Any())
+            {
+                <div class="d-flex flex-wrap gap-1">
+                    @foreach (var author in Model.Authors.OrderBy(a => a.Surname).ThenBy(a => a.Name))
+                    {
+                        <a href="@Url.Action("Details", "Authors", new { id = author.Id })" class="badge rounded-pill bg-success text-decoration-none">
+                            @author.Name @author.Surname
+                        </a>
+                    }
+                </div>
+            }
+            else
+            {
+                <span class="text-muted">Brak przypisanych autorów</span>
+            }
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Genres)
+        </dt>
+
+        <dd>
+            @if (Model.Genres != null && Model.Genres.Any())
+            {
+                <div class="d-flex flex-wrap gap-1">
+                    @foreach (var genre in Model.Genres.OrderBy(g => g.Name))
+                    {
+                        <span class="badge rounded-pill bg-secondary">@genre.Name</span>
+                    }
+                </div>
+            }
+            else
+            {
+                <span class="text-muted">Brak przypisanych gatunków</span>
+            }
+        </dd>
+
     </dl>
 </div>
 <p>

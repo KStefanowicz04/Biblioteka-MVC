@@ -49,9 +49,72 @@
             </div>
         </div>
 
-        <div class="form-group">
+        <div class="form-group mt-3">
+            @Html.LabelFor(model => model.Authors, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @{
+                    var allAuthors = ViewBag.AllAuthors as IEnumerable<Biblioteka_MVC.Models.Author> ?? Enumerable.Empty<Biblioteka_MVC.Models.Author>();
+                    var selectedAuthorIds = ViewBag.SelectedAuthorIds as HashSet<int> ?? new HashSet<int>();
+                }
+                @if (allAuthors.Any())
+                {
+                    <div class="d-flex flex-wrap gap-2 mt-1">
+                        @foreach (var author in allAuthors)
+                        {
+                            var isChecked = selectedAuthorIds.Contains(author.Id);
+                            <input type="checkbox"
+                                   class="btn-check"
+                                   id="author-@author.Id"
+                                   name="selectedAuthorIds"
+                                   value="@author.Id"
+                                   autocomplete="off"
+                                   @(isChecked ? "checked" : "") />
+                            <label class="btn btn-outline-success btn-sm rounded-pill" for="author-@author.Id">
+                                @author.Name @author.Surname
+                            </label>
+                        }
+                    </div>
+                    <small class="form-text text-muted">Możesz wybrać jednego lub kilku istniejących autorów.</small>
+                }
+                else
+                {
+                    <p class="text-muted mb-0">
+                        Brak autorów w bazie danych. @Html.ActionLink("Dodaj najpierw autora", "Create", "Authors")
+                    </p>
+                }
+            </div>
+        </div>
+
+        <div class="form-group mt-3">
+            @Html.LabelFor(model => model.Genres, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @{
+                    var allGenres = ViewBag.AllGenres as IEnumerable<Biblioteka_MVC.Models.Genre> ?? Enumerable.Empty<Biblioteka_MVC.Models.Genre>();
+                    var selectedGenreIds = ViewBag.SelectedGenreIds as HashSet<int> ?? new HashSet<int>();
+                }
+                <div class="d-flex flex-wrap gap-2 mt-1">
+                    @foreach (var genre in allGenres)
+                    {
+                        var isChecked = selectedGenreIds.Contains(genre.Id);
+                        <input type="checkbox"
+                               class="btn-check"
+                               id="genre-@genre.Id"
+                               name="selectedGenreIds"
+                               value="@genre.Id"
+                               autocomplete="off"
+                               @(isChecked ? "checked" : "") />
+                        <label class="btn btn-outline-primary btn-sm rounded-pill" for="genre-@genre.Id">
+                            @genre.Name
+                        </label>
+                    }
+                </div>
+                <small class="form-text text-muted">Możesz wybrać kilka gatunków.</small>
+            </div>
+        </div>
+
+        <div class="form-group mt-3">
             <div class="col-md-offset-2 col-md-10">
-                <input type="submit" value="Save" class="btn btn-default" />
+                <input type="submit" value="Save" class="btn btn-primary" />
             </div>
         </div>
     </div>
