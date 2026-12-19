@@ -14,6 +14,12 @@ namespace Biblioteka_MVC.Controllers
     {
         private LibraryDatabaseContext db = new LibraryDatabaseContext();
 
+        private void PopulateGenres(IEnumerable<int> selectedGenreIds = null)
+        {
+            ViewBag.AllGenres = db.Genres.OrderBy(g => g.Name).ToList();
+            ViewBag.SelectedGenreIds = new HashSet<int>(selectedGenreIds ?? Enumerable.Empty<int>());
+        }
+
         private void PopulateAuthors(int? selectedAuthorId = null)
         {
             var authors = db.Authors
@@ -33,7 +39,7 @@ namespace Biblioteka_MVC.Controllers
         // GET: Books
         public ActionResult Index()
         {
-            return View(db.Books.Include(b => b.Authors).ToList());
+            return View(db.Books.Include(b => b.Authors).Include(b => b.Genres).ToList());
         }
 
         // GET: Books/Details/5
@@ -43,7 +49,7 @@ namespace Biblioteka_MVC.Controllers
             {
                 return new HttpStatusCodeResult(HttpStatusCode.BadRequest);
             }
-            Book book = db.Books.Include(b => b.Authors).FirstOrDefault(b => b.Id == id);
+            Book book = db.Books.Include(b => b.Authors).Include(b => b.Genres).FirstOrDefault(b => b.Id == id);
             if (book == null)
             {
                 return HttpNotFound();
@@ -55,6 +61,7 @@ namespace Biblioteka_MVC.Controllers
         public ActionResult Create()
         {
             PopulateAuthors();
+            PopulateGenres();
             return View();
         }
 
@@ -63,7 +70,7 @@ namespace Biblioteka_MVC.Controllers
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Create([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl")] Book book, int? selectedAuthorId)
+        public ActionResult Create([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl")] Book book, int? selectedAuthorId, int[] selectedGenreIds)
         {
             if (ModelState.IsValid)
             {
@@ -76,12 +83,24 @@ namespace Biblioteka_MVC.Controllers
                     }
                 }
 
+                if (selectedGenreIds != null && selectedGenreIds.Length > 0)
+                {
+                    var selectedGenres = db.Genres
+                        .Where(g => selectedGenreIds.Contains(g.Id))
+                        .ToList();
+                    foreach (var genre in selectedGenres)
+                    {
+                        book.Genres.Add(genre);
+                    }
+                }
+
                 db.Books.Add(book);
                 db.SaveChanges();
                 return RedirectToAction("Index");
             }
 
             PopulateAuthors(selectedAuthorId);
+            PopulateGenres(selectedGenreIds);
             return View(book);
         }
 
@@ -92,12 +111,13 @@ namespace Biblioteka_MVC.Controllers
             {
                 return new HttpStatusCodeResult(HttpStatusCode.BadRequest);
             }
-            Book book = db.Books.Include(b => b.Authors).FirstOrDefault(b => b.Id == id);
+            Book book = db.Books.Include(b => b.Authors).Include(b => b.Genres).FirstOrDefault(b => b.Id == id);
             if (book == null)
             {
                 return HttpNotFound();
             }
             PopulateAuthors(book.Authors.Select(a => (int?)a.Id).FirstOrDefault());
+            PopulateGenres(book.Genres.Select(g => g.Id));
             return View(book);
         }
 
@@ -106,11 +126,11 @@ namespace Biblioteka_MVC.Controllers
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Edit([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl")] Book book, int? selectedAuthorId)
+        public ActionResult Edit([Bind(Include = "Id,Title,PublishingDate,ISBN,ImageUrl")] Book book, int? selectedAuthorId, int[] selectedGenreIds)
         {
             if (ModelState.IsValid)
             {
-                var existingBook = db.Books.Include(b => b.Authors).FirstOrDefault(b => b.Id == book.Id);
+                var existingBook = db.Books.Include(b => b.Authors).Include(b => b.Genres).FirstOrDefault(b => b.Id == book.Id);
                 if (existingBook == null)
                 {
                     return HttpNotFound();
@@ -131,11 +151,24 @@ namespace Biblioteka_MVC.Controllers
                     }
                 }
 
+                existingBook.Genres.Clear();
+                if (selectedGenreIds != null && selectedGenreIds.Length > 0)
+                {
+                    var selectedGenres = db.Genres
+                        .Where(g => selectedGenreIds.Contains(g.Id))
+                        .ToList();
+                    foreach (var genre in selectedGenres)
+                    {
+                        existingBook.Genres.Add(genre);
+                    }
+                }
+
                 db.SaveChanges();
                 return RedirectToAction("Index");
             }
 
             PopulateAuthors(selectedAuthorId);
+            PopulateGenres(selectedGenreIds);
             return View(book);
         }
 
@@ -146,7 +179,7 @@ namespace Biblioteka_MVC.Controllers
             {
                 return new HttpStatusCodeResult(HttpStatusCode.BadRequest);
             }
-            Book book = db.Books.Include(b => b.Authors).FirstOrDefault(b => b.Id == id);
+            Book book = db.Books.Include(b => b.Authors).Include(b => b.Genres).FirstOrDefault(b => b.Id == id);
             if (book == null)
             {
                 return HttpNotFound();

@@ -36,6 +36,15 @@
                         @string.Join(", ", item.Authors.OrderBy(a => a.Surname).ThenBy(a => a.Name).Select(a => (a.Name + " " + a.Surname).Trim()))
                     </p>
                 }
+                @if (item.Genres != null && item.Genres.Any())
+                {
+                    <div class="d-flex flex-wrap gap-1 mt-2">
+                        @foreach (var genre in item.Genres.OrderBy(g => g.Name))
+                        {
+                            <span class="badge rounded-pill bg-secondary">@genre.Name</span>
+                        }
+                    </div>
+                }
             </div>
             <a href="@Url.Action("Details", new { id = item.Id })" class="stretched-link" aria-label="Szczegóły książki: @item.Title"></a>
         </div>

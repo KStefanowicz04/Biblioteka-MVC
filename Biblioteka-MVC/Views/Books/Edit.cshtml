@@ -63,6 +63,42 @@
         </div>
 
         <div class="form-group mt-3">
+            @Html.LabelFor(model => model.Genres, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @{
+                    var allGenres = ViewBag.AllGenres as IEnumerable<Biblioteka_MVC.Models.Genre> ?? Enumerable.Empty<Biblioteka_MVC.Models.Genre>();
+                    var selectedGenreIds = ViewBag.SelectedGenreIds as HashSet<int> ?? new HashSet<int>();
+                }
+                @if (allGenres.Any())
+                {
+                    <div class="d-flex flex-wrap gap-2 mt-1">
+                        @foreach (var genre in allGenres)
+                        {
+                            var isChecked = selectedGenreIds.Contains(genre.Id);
+                            <input type="checkbox"
+                                   class="btn-check"
+                                   id="genre-@genre.Id"
+                                   name="selectedGenreIds"
+                                   value="@genre.Id"
+                                   autocomplete="off"
+                                   @(isChecked ? "checked" : "") />
+                            <label class="btn btn-outline-primary btn-sm rounded-pill" for="genre-@genre.Id">
+                                @genre.Name
+                            </label>
+                        }
+                    </div>
+                    <small class="form-text text-muted">Możesz wybrać kilka gatunków z bazy danych.</small>
+                }
+                else
+                {
+                    <p class="text-muted mb-0">
+                        Brak gatunków w bazie danych. @Html.ActionLink("Dodaj najpierw gatunek", "Create", "Genres")
+                    </p>
+                }
+            </div>
+        </div>
+
+        <div class="form-group mt-3">
             <div class="col-md-offset-2 col-md-10">
                 <input type="submit" value="Save" class="btn btn-primary" />
             </div>
