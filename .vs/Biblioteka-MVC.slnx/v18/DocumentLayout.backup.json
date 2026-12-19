@@ -3,20 +3,43 @@
   "WorkspaceRootPath": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|c:\\users\\anton\\mozelepszmvc\\biblioteka-mvc\\biblioteka-mvc\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anton\\AppData\\Local\\Temp\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\GenresController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Biblioteka-MVC\\Controllers\\GenresController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\App_Start\\WebApiConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Biblioteka-MVC\\App_Start\\WebApiConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\models\\bookmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\models\\bookmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\models\\librarydatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\models\\librarydatabasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -75,24 +98,12 @@
       "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\models\\authormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\models\\bookmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\models\\bookmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|solutionrelative:biblioteka-mvc\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1E892B12-2F15-47DF-8190-2A5106DE1A51}|Biblioteka-MVC\\Biblioteka-MVC.csproj|C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\biblioteka-mvc\\migrations\\202611171547254_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -114,8 +125,152 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\App_Start\\WebApiConfig.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:37:31.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\anton\\AppData\\Local\\Temp\\readme.txt",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\readme.txt",
+              "ToolTip": "readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-19T15:37:13.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenresController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\GenresController.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\GenresController.cs",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\GenresController.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\Controllers\\GenresController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:37:13.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Models\\UserModel.cs",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\UserModel.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\Models\\UserModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T13:00:54.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LibraryDatabaseContext.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\LibraryDatabaseContext.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Models\\LibraryDatabaseContext.cs",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\LibraryDatabaseContext.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\Models\\LibraryDatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T15:36:26.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T11:51:00.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAcwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T15:15:03.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T14:17:51.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Register\\Index.cshtml",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Register\\Index.cshtml",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Register\\Index.cshtml",
+              "RelativeToolTip": "Biblioteka-MVC\\Views\\Register\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T14:11:50.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Biblioteka-MVC\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T14:12:13.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookModel.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\BookModel.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Models\\BookModel.cs",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\BookModel.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\Models\\BookModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwCoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-27T15:28:00.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Global.asax.cs",
+              "RelativeToolTip": "Biblioteka-MVC\\Global.asax.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBMAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T16:30:38.614Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 3,
@@ -130,19 +285,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Login\\Index.cshtml",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Login\\Index.cshtml",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Login\\Index.cshtml",
-              "RelativeToolTip": "Biblioteka-MVC\\Views\\Login\\Index.cshtml",
-              "ViewState": "AgIAAAUAAAAAAAAAAADwvxgAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T14:01:44.31Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "LoginController.cs",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\LoginController.cs",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\LoginController.cs",
@@ -154,92 +297,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "UserModel.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\UserModel.cs",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Models\\UserModel.cs",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\UserModel.cs",
-              "RelativeToolTip": "Biblioteka-MVC\\Models\\UserModel.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAA1wA4AAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T13:00:54.072Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "LibraryDatabaseContext.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\LibraryDatabaseContext.cs",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Models\\LibraryDatabaseContext.cs",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\LibraryDatabaseContext.cs",
-              "RelativeToolTip": "Biblioteka-MVC\\Models\\LibraryDatabaseContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T15:36:26.939Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Biblioteka-MVC\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T11:51:00.286Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "BooksController.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\BooksController.cs",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\BooksController.cs",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\BooksController.cs",
-              "RelativeToolTip": "Biblioteka-MVC\\Controllers\\BooksController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T15:15:03.333Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RegisterController.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\RegisterController.cs",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\RegisterController.cs",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\RegisterController.cs",
-              "RelativeToolTip": "Biblioteka-MVC\\Controllers\\RegisterController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T14:17:51.418Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Register\\Index.cshtml",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Register\\Index.cshtml",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Register\\Index.cshtml",
-              "RelativeToolTip": "Biblioteka-MVC\\Views\\Register\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T14:11:50.463Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "About.cshtml",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Home\\About.cshtml",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Home\\About.cshtml",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Home\\About.cshtml",
-              "RelativeToolTip": "Biblioteka-MVC\\Views\\Home\\About.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "Biblioteka-MVC\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxgAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T14:12:13.675Z"
+              "WhenOpened": "2026-11-28T14:01:44.31Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "LoginModel.cs",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\LoginModel.cs",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Models\\LoginModel.cs",
@@ -251,7 +321,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Books\\Index.cshtml",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Books\\Index.cshtml",
@@ -263,7 +333,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Books\\Edit.cshtml",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Books\\Edit.cshtml",
@@ -275,7 +345,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 15,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Books\\Create.cshtml",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Books\\Create.cshtml",
@@ -287,7 +357,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Authors\\Create.cshtml",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Authors\\Create.cshtml",
@@ -299,7 +369,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Shared\\_Layout.cshtml",
@@ -311,7 +381,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "Logout.cshtml",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Login\\Logout.cshtml",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Login\\Logout.cshtml",
@@ -323,7 +393,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 23,
               "Title": "AuthorModel.cs",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\AuthorModel.cs",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Models\\AuthorModel.cs",
@@ -335,7 +405,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 22,
               "Title": "AuthorsController.cs",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Controllers\\AuthorsController.cs",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Controllers\\AuthorsController.cs",
@@ -347,19 +417,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "BookModel.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\BookModel.cs",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Models\\BookModel.cs",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Models\\BookModel.cs",
-              "RelativeToolTip": "Biblioteka-MVC\\Models\\BookModel.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-27T15:28:00.846Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 24,
               "Title": "Web.config",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Web.config",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Web.config",
@@ -372,7 +430,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 27,
               "Title": "Configuration.cs",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Migrations\\Configuration.cs",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Migrations\\Configuration.cs",
@@ -384,19 +442,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Global.asax.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Global.asax.cs",
-              "RelativeDocumentMoniker": "Biblioteka-MVC\\Global.asax.cs",
-              "ToolTip": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Global.asax.cs",
-              "RelativeToolTip": "Biblioteka-MVC\\Global.asax.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBMAAABSAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T16:30:38.614Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 26,
               "Title": "202611171547254_Init.cs",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Migrations\\202611171547254_Init.cs",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Migrations\\202611171547254_Init.cs",
@@ -408,7 +454,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 25,
               "Title": "Web.config",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\Views\\Web.config",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\Views\\Web.config",
@@ -420,7 +466,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 28,
               "Title": "packages.config",
               "DocumentMoniker": "C:\\Users\\anton\\mozelepszmvc\\Biblioteka-MVC\\Biblioteka-MVC\\packages.config",
               "RelativeDocumentMoniker": "Biblioteka-MVC\\packages.config",

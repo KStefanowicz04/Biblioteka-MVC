@@ -63,26 +63,6 @@
             }
         </dd>
 
-        <dt>
-            @Html.DisplayNameFor(model => model.Genres)
-        </dt>
-
-        <dd>
-            @if (Model.Genres != null && Model.Genres.Any())
-            {
-                <div class="d-flex flex-wrap gap-1">
-                    @foreach (var genre in Model.Genres.OrderBy(g => g.Name))
-                    {
-                        <span class="badge rounded-pill bg-secondary">@genre.Name</span>
-                    }
-                </div>
-            }
-            else
-            {
-                <span class="text-muted">Brak przypisanych gatunków</span>
-            }
-        </dd>
-
     </dl>
 
     @using (Html.BeginForm()) {
