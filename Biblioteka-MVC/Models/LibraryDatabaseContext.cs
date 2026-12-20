@@ -16,5 +16,16 @@ namespace Biblioteka_MVC.Models
         public DbSet<Book> Books { get; set; }
         public DbSet<Genre> Genres { get; set; }
         public DbSet<User> Users { get; set; }
+
+        protected override void OnModelCreating(DbModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<Genre>()
+                .HasOptional(g => g.ParentGenre)
+                .WithMany(g => g.SubGenres)
+                .HasForeignKey(g => g.ParentGenreId)
+                .WillCascadeOnDelete(false);
+
+            base.OnModelCreating(modelBuilder);
+        }
     }
 }

@@ -25,9 +25,17 @@
             </div>
         </div>
 
-        <div class="form-group">
+        <div class="form-group mt-3">
+            @Html.LabelFor(model => model.ParentGenreId, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.DropDownList("ParentGenreId", null, "-- Brak (gatunek główny) --", new { @class = "form-select" })
+                @Html.ValidationMessageFor(model => model.ParentGenreId, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="form-group mt-3">
             <div class="col-md-offset-2 col-md-10">
-                <input type="submit" value="Save" class="btn btn-default" />
+                <input type="submit" value="Save" class="btn btn-primary" />
             </div>
         </div>
     </div>

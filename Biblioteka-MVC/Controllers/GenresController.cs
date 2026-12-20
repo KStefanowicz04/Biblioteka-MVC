@@ -14,10 +14,74 @@ namespace Biblioteka_MVC.Controllers
     {
         private LibraryDatabaseContext db = new LibraryDatabaseContext();
 
+        private HashSet<int> GetDescendantIds(int genreId, List<Genre> allGenres)
+        {
+            var descendants = new HashSet<int>();
+            var queue = new Queue<int>();
+            queue.Enqueue(genreId);
+
+            while (queue.Count > 0)
+            {
+                var currentId = queue.Dequeue();
+                foreach (var child in allGenres.Where(g => g.ParentGenreId == currentId))
+                {
+                    if (descendants.Add(child.Id))
+                    {
+                        queue.Enqueue(child.Id);
+                    }
+                }
+            }
+
+            return descendants;
+        }
+
+        private void PopulateParentGenres(int? selectedParentId = null, int? excludeGenreId = null)
+        {
+            var allGenres = db.Genres.OrderBy(g => g.Name).ToList();
+            var excludedIds = new HashSet<int>();
+
+            if (excludeGenreId.HasValue)
+            {
+                excludedIds.Add(excludeGenreId.Value);
+                foreach (var id in GetDescendantIds(excludeGenreId.Value, allGenres))
+                {
+                    excludedIds.Add(id);
+                }
+            }
+
+            var items = new List<SelectListItem>();
+            void AddChildren(int? parentId, int level)
+            {
+                var children = allGenres
+                    .Where(g => g.ParentGenreId == parentId && !excludedIds.Contains(g.Id))
+                    .OrderBy(g => g.Name);
+
+                foreach (var child in children)
+                {
+                    var prefix = level > 0 ? string.Concat(Enumerable.Repeat("— ", level)) : string.Empty;
+                    items.Add(new SelectListItem
+                    {
+                        Value = child.Id.ToString(),
+                        Text = prefix + child.Name,
+                        Selected = selectedParentId.HasValue && selectedParentId.Value == child.Id
+                    });
+                    AddChildren(child.Id, level + 1);
+                }
+            }
+
+            AddChildren(null, 0);
+            ViewBag.ParentGenreId = new SelectList(items, "Value", "Text", selectedParentId?.ToString());
+        }
+
         // GET: Genres
         public ActionResult Index()
         {
-            return View(db.Genres.ToList());
+            var genres = db.Genres
+                .Include(g => g.ParentGenre)
+                .Include(g => g.SubGenres)
+                .OrderBy(g => g.Name)
+                .ToList();
+            return View(genres);
         }
 
         // GET: Genres/Details/5
@@ -27,7 +91,11 @@ namespace Biblioteka_MVC.Controllers
             {
                 return new HttpStatusCodeResult(HttpStatusCode.BadRequest);
             }
-            Genre genre = db.Genres.Find(id);
+            Genre genre = db.Genres
+                .Include(g => g.ParentGenre)
+                .Include(g => g.SubGenres)
+                .Include(g => g.Books)
+                .FirstOrDefault(g => g.Id == id);
             if (genre == null)
             {
                 return HttpNotFound();
@@ -36,17 +104,16 @@ namespace Biblioteka_MVC.Controllers
         }
 
         // GET: Genres/Create
-        public ActionResult Create()
+        public ActionResult Create(int? parentId)
         {
-            return View();
+            PopulateParentGenres(parentId);
+            return View(new Genre { ParentGenreId = parentId });
         }
 
         // POST: Genres/Create
-        // Aby zapewnić ochronę przed atakami polegającymi na przesyłaniu dodatkowych danych, włącz określone właściwości, z którymi chcesz utworzyć powiązania.
-        // Aby uzyskać więcej szczegółów, zobacz https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Create([Bind(Include = "Id,Name")] Genre genre)
+        public ActionResult Create([Bind(Include = "Id,Name,ParentGenreId")] Genre genre)
         {
             if (ModelState.IsValid)
             {
@@ -55,6 +122,7 @@ namespace Biblioteka_MVC.Controllers
                 return RedirectToAction("Index");
             }
 
+            PopulateParentGenres(genre.ParentGenreId);
             return View(genre);
         }
 
@@ -70,22 +138,33 @@ namespace Biblioteka_MVC.Controllers
             {
                 return HttpNotFound();
             }
+            PopulateParentGenres(genre.ParentGenreId, genre.Id);
             return View(genre);
         }
 
         // POST: Genres/Edit/5
-        // Aby zapewnić ochronę przed atakami polegającymi na przesyłaniu dodatkowych danych, włącz określone właściwości, z którymi chcesz utworzyć powiązania.
-        // Aby uzyskać więcej szczegółów, zobacz https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Edit([Bind(Include = "Id,Name")] Genre genre)
+        public ActionResult Edit([Bind(Include = "Id,Name,ParentGenreId")] Genre genre)
         {
+            if (genre.ParentGenreId.HasValue)
+            {
+                var allGenres = db.Genres.AsNoTracking().ToList();
+                var descendants = GetDescendantIds(genre.Id, allGenres);
+                if (genre.ParentGenreId.Value == genre.Id || descendants.Contains(genre.ParentGenreId.Value))
+                {
+                    ModelState.AddModelError("ParentGenreId", "Gatunek nie może być swoim własnym gatunkiem nadrzędnym ani należeć do własnego podgatunku.");
+                }
+            }
+
             if (ModelState.IsValid)
             {
                 db.Entry(genre).State = EntityState.Modified;
                 db.SaveChanges();
                 return RedirectToAction("Index");
             }
+
+            PopulateParentGenres(genre.ParentGenreId, genre.Id);
             return View(genre);
         }
 
@@ -96,7 +175,10 @@ namespace Biblioteka_MVC.Controllers
             {
                 return new HttpStatusCodeResult(HttpStatusCode.BadRequest);
             }
-            Genre genre = db.Genres.Find(id);
+            Genre genre = db.Genres
+                .Include(g => g.ParentGenre)
+                .Include(g => g.SubGenres)
+                .FirstOrDefault(g => g.Id == id);
             if (genre == null)
             {
                 return HttpNotFound();
@@ -109,9 +191,18 @@ namespace Biblioteka_MVC.Controllers
         [ValidateAntiForgeryToken]
         public ActionResult DeleteConfirmed(int id)
         {
-            Genre genre = db.Genres.Find(id);
-            db.Genres.Remove(genre);
-            db.SaveChanges();
+            Genre genre = db.Genres.Include(g => g.SubGenres).FirstOrDefault(g => g.Id == id);
+            if (genre != null)
+            {
+                // Przenieś podgatunki poziom wyżej przed usunięciem rodzica
+                foreach (var subGenre in genre.SubGenres.ToList())
+                {
+                    subGenre.ParentGenreId = genre.ParentGenreId;
+                }
+
+                db.Genres.Remove(genre);
+                db.SaveChanges();
+            }
             return RedirectToAction("Index");
         }
 

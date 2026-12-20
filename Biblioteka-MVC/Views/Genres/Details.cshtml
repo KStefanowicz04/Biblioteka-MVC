@@ -1,23 +1,74 @@
 ﻿@model Biblioteka_MVC.Models.Genre
 
 @{
-    ViewBag.Title = "Details";
+    ViewBag.Title = "Szczegóły gatunku";
 }
 
-<h2>Details</h2>
+<h2>Szczegóły gatunku</h2>
 
 <div>
-    <h4>Genre</h4>
+    <h4>Gatunek</h4>
     <hr />
     <dl class="dl-horizontal">
         <dt>
             @Html.DisplayNameFor(model => model.Name)
         </dt>
-
         <dd>
             @Html.DisplayFor(model => model.Name)
         </dd>
 
+        <dt>
+            @Html.DisplayNameFor(model => model.ParentGenre)
+        </dt>
+        <dd>
+            @if (Model.ParentGenre != null)
+            {
+                @Html.ActionLink(Model.ParentGenre.Name, "Details", new { id = Model.ParentGenre.Id })
+            }
+            else
+            {
+                <span class="text-muted">Brak (gatunek główny)</span>
+            }
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.SubGenres)
+        </dt>
+        <dd>
+            @if (Model.SubGenres != null && Model.SubGenres.Any())
+            {
+                <ul class="mb-2">
+                    @foreach (var sub in Model.SubGenres.OrderBy(g => g.Name))
+                    {
+                        <li>@Html.ActionLink(sub.Name, "Details", new { id = sub.Id })</li>
+                    }
+                </ul>
+            }
+            else
+            {
+                <span class="text-muted d-block mb-2">Brak podgatunków</span>
+            }
+            @Html.ActionLink("+ Dodaj podgatunek", "Create", new { parentId = Model.Id }, new { @class = "btn btn-sm btn-outline-success" })
+        </dd>
+
+        <dt>
+            Książki w tym gatunku
+        </dt>
+        <dd>
+            @if (Model.Books != null && Model.Books.Any())
+            {
+                <ul>
+                    @foreach (var book in Model.Books.OrderBy(b => b.Title))
+                    {
+                        <li>@Html.ActionLink(book.Title, "Details", "Books", new { id = book.Id }, null)</li>
+                    }
+                </ul>
+            }
+            else
+            {
+                <span class="text-muted">Brak przypisanych książek</span>
+            }
+        </dd>
     </dl>
 </div>
 <p>
