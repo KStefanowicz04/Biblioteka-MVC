@@ -17,10 +17,12 @@ namespace Biblioteka_MVC.Models
 
         // Imię autora
         [Display(Name = "Imię")]
+        [Required(ErrorMessage = "Imię jest wymagane")]
         public string Name { get; set; }
 
         // Nazwisko autora
         [Display(Name = "Nazwisko")]
+        [Required(ErrorMessage = "Nazwisko jest wymagane")]
         public string Surname { get; set; }
 
         // Adres obrazu autora
@@ -28,6 +30,6 @@ namespace Biblioteka_MVC.Models
         public string ImageUrl { get; set; }
 
         // Książki autora
-        public ICollection<Book> Books { get; set; }
+        public virtual ICollection<Book> Books { get; set; } = new List<Book>();
     }
 }
