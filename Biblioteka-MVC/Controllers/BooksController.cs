@@ -99,6 +99,7 @@ namespace Biblioteka_MVC.Controllers
                     }
                 }
 
+                book.CreatedAt = DateTime.Now;
                 db.Books.Add(book);
                 db.SaveChanges();
                 return RedirectToAction("Index");

@@ -38,6 +38,10 @@ namespace Biblioteka_MVC.Models
         [Display(Name = "Adres obrazu")]
         public string ImageUrl { get; set; }
 
+        // Data dodania książki do biblioteki
+        [Display(Name = "Data dodania")]
+        public DateTime CreatedAt { get; set; } = DateTime.Now;
+
         // Stany magazynowe książki
         [Display(Name = "Liczba egzemplarzy")]
         [Range(0, int.MaxValue, ErrorMessage = "Liczba egzemplarzy nie może być ujemna")]
