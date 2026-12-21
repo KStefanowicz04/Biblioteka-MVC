@@ -39,8 +39,18 @@
                                 <i class="material-icons">wb_sunny</i>
                             </button>
                         </li>
-                        <li>@Html.ActionLink("Logowanie", "Index", "Login", new { area = "" }, new { @class = "nav-link" })</li>
-                        <li>@Html.ActionLink("Rejestracja", "Index", "Register", new { area = "" }, new { @class = "nav-link" })</li>
+                        @* Logowanie/Rejestracja jeśli użytkownik nie jest zalogowany *@
+                        @if (User.Identity.IsAuthenticated == false)
+                        {
+                            <li>@Html.ActionLink("Logowanie", "Index", "Login", new { area = "" }, new { @class = "nav-link" })</li>
+                            <li>@Html.ActionLink("Rejestracja", "Index", "Register", new { area = "" }, new { @class = "nav-link" })</li>
+                        }
+                        @* Wylogowanie jeśli użytkownik jest zalogowany *@
+                        else
+                        {
+                            <li>@Html.ActionLink("Wyloguj", "Logout", "Login", new { area = "" }, new { @class = "nav-link" })</li>
+                        }
+
                     </ul>
                 </div>
             </div>

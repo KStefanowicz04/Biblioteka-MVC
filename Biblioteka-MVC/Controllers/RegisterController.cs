@@ -1,10 +1,12 @@
 ﻿using Biblioteka_MVC.Models;
+using Microsoft.AspNetCore.Cryptography.KeyDerivation;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net.Http;
 using System.Security.Claims;
 using System.Security.Cryptography;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 using System.Web;
@@ -35,7 +37,7 @@ namespace Biblioteka_MVC.Controllers
                 Name = registerModel.Name,
                 Surname = registerModel.Surname,
                 Email = registerModel.Email,
-                Password = Encoding.ASCII.GetBytes(registerModel.Password)  // Hasło trzeba zahashować, tutaj jest tylko zmiana na byte[]
+                Password = HashPassword(registerModel.Password)
                 //Roles = new List<Role> { }  // Lista ról użytkownika, jeszcze tego nie ma
             };
 
@@ -44,6 +46,15 @@ namespace Biblioteka_MVC.Controllers
             await _context.SaveChangesAsync();
 
             return RedirectToAction("Index", "Login");
+        }
+
+        // Funkcja do hashowania hasła
+        public static byte[] HashPassword(string password)
+        {
+            using (var sha = SHA256.Create())
+            {
+                return sha.ComputeHash(Encoding.UTF8.GetBytes(password));
+            }
         }
 
         // GET: Rejestracja/Sukces
